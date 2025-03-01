@@ -1,8 +1,8 @@
-**Wiki**
+## **Wiki**
 
 - [Home](https://github.com/SimpliAj/KeyForge/wiki/)
 
-**Informations:**
+## **Informations:**
 - [📌 To‐Do](https://github.com/SimpliAj/KeyForge/wiki/%F0%9F%93%8C-To%E2%80%90Do)
 - [📂 File Structure](https://github.com/SimpliAj/KeyForge/wiki/%F0%9F%93%82-File-Structure)
 - [🔒 Security Highlights](https://github.com/SimpliAj/KeyForge/wiki/%F0%9F%94%92-Security-Highlights)
