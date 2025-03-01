@@ -1,5 +1,3 @@
-## 📂 File Structure
-
 - `main.py`: Core logic and GUI orchestration.
 - `design_config.py`: Themes, window sizes, language settings.
 - `encryption_utils.py`: Encryption, file I/O, backup/restore.
