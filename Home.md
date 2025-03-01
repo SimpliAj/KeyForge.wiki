@@ -10,7 +10,7 @@ KeyForge combines powerful security with ease of use:
 - **Portability**: Hidden files (e.g., `.passwords.json`) stay next to the executable, perfect for USB use.
 - **Tamper Protection**: Detects unauthorized changes and wipes data to keep it safe.
 
-Released as standalone executables (`KeyForge-1.0.0-Windows.exe` and `KeyForge-1.0.0-macOS.app.zip`), KeyForge is ready to download from our [GitHub Releases](https://github.com/SimpliAj/KeyForge/releases).
+Released as standalone executables, KeyForge is ready to download from our [GitHub Releases](https://github.com/SimpliAj/KeyForge/releases).
 
 ## Why Use KeyForge?
 
