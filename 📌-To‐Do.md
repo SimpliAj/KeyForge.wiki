@@ -1,0 +1,4 @@
+- [ ]  Browser Extension: Integrate with Chrome/Firefox for autofill.
+- [ ]  UI Upgrade: Modernize Tkinter or port to a web framework.
+- [ ]  Enhanced Notes: Add rich text formatting (e.g., colors, lists).
+- [ ]  Auto Updater: Automatic Update for the .exe or macos executable (download via releases)
