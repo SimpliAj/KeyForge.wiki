@@ -1,0 +1,1 @@
+- [x] Hidden file creation bug on macOS .app builds fixed—files now correctly appear in the same directory as the executable.
